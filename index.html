@@ -1,2 +1,88 @@
-<h1>Graz Biryani House</h1>
-<p>Welcome! Best biryani in Graz.</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Afzaal Hanif | DevOps & Cloud</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 48px 20px;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 2.4rem; }
+    .role { color: var(--accent); font-size: 1.2rem; margin-bottom: 24px; }
+    section {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 { font-size: 1.1rem; margin-bottom: 12px; color: var(--accent); }
+    ul { padding-left: 20px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      border: 1px solid var(--accent);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.9rem;
+    }
+    a { color: var(--accent); }
+    footer { color: var(--muted); font-size: 0.85rem; text-align: center; margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Afzaal Hanif</h1>
+    <p class="role">Aspiring DevOps / Cloud Engineer &middot; Graz, Austria</p>
+
+    <section>
+      <h2>About</h2>
+      <p>
+        BSc in Computer Science, currently studying Computational Social Systems (MSc) at TU Graz.
+        After 4&ndash;5 years in graphic and brand design, I'm moving into DevOps and Cloud Engineering.
+      </p>
+    </section>
+
+    <section>
+      <h2>Currently</h2>
+      <ul>
+        <li>Preparing for the CKAD and CKA Kubernetes certifications</li>
+        <li>Learning Docker, Kubernetes and Linux hands-on</li>
+        <li>Open to DevOps / Cloud internships and working-student roles in Austria</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Tools</h2>
+      <div class="tags">
+        <span class="tag">Linux</span>
+        <span class="tag">Bash</span>
+        <span class="tag">Git</span>
+        <span class="tag">Docker</span>
+        <span class="tag">Kubernetes</span>
+        <span class="tag">YAML</span>
+        <span class="tag">nginx</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Find me</h2>
+      <p><a href="https://github.com/afzaal-hanif">github.com/afzaal-hanif</a></p>
+    </section>
+
+    <footer>This page runs in a Docker container: nginx serving a static site built from my own Dockerfile.</footer>
+  </main>
+</body>
+</html>
